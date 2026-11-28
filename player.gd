@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-@export var velocidade: float = 220.0
+@export var velocidade: float = 300.0
 @export var gravidade: float = 1200.0
 
 func _physics_process(delta: float) -> void:
