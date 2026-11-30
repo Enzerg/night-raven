@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c1fikecca25bo"]
 
 [ext_resource type="Script" uid="uid://brmhh1n85ykkd" path="res://player.gd" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://b53y0gsp67csg" path="res://dummy.gd" id="2_0xm2m"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5nqf8"]
 radius = 12.0
@@ -9,11 +10,20 @@ height = 48.0
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5nqf8"]
 size = Vector2(32, 48)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7gi2t"]
+size = Vector2(48, 32)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7dm0k"]
 size = Vector2(1152, 32)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_a74y6"]
 size = Vector2(48, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lj4b8"]
+size = Vector2(24, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a3hwu"]
+size = Vector2(32, 48)
 
 [node name="Main" type="Node2D" unique_id=431180604]
 
@@ -35,6 +45,14 @@ offset_transform_position = Vector2(-12, -24)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/Hurtbox" unique_id=364984774]
 shape = SubResource("RectangleShape2D_5nqf8")
 
+[node name="Hitbox" type="Area2D" parent="Player" unique_id=1761941490]
+position = Vector2(28, 0)
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/Hitbox" unique_id=1188562758]
+shape = SubResource("RectangleShape2D_7gi2t")
+
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1720321882]
 position = Vector2(576, 560)
 
@@ -49,14 +67,36 @@ offset_bottom = 16.0
 offset_transform_position = Vector2(-576, -16)
 
 [node name="GolpeTeste" type="Area2D" parent="." unique_id=101654863 groups=["golpe_teste"]]
+position = Vector2(900, 520)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="GolpeTeste" unique_id=722790434]
 position = Vector2(400, 520)
 shape = SubResource("RectangleShape2D_a74y6")
 
-[node name="ColorRect" type="ColorRect" parent="GolpeTeste" unique_id=509737193]
+[node name="Visual" type="ColorRect" parent="GolpeTeste" unique_id=509737193]
 offset_left = 376.0
 offset_top = 496.0
 offset_right = 424.0
 offset_bottom = 544.0
 color = Color(0.87563205, 0, 0.11166792, 1)
+
+[node name="Dummy" type="StaticBody2D" parent="." unique_id=1888331742]
+position = Vector2(647, 518)
+script = ExtResource("2_0xm2m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Dummy" unique_id=1252460574]
+shape = SubResource("RectangleShape2D_lj4b8")
+
+[node name="Visual" type="ColorRect" parent="Dummy" unique_id=1784958643]
+offset_left = -12.0
+offset_top = -24.0
+offset_right = 12.0
+offset_bottom = 24.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Hurtbox" type="Area2D" parent="Dummy" unique_id=44086857 groups=["hurtbox_inimigo"]]
+collision_layer = 4
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Dummy/Hurtbox" unique_id=1148967322]
+shape = SubResource("RectangleShape2D_a3hwu")

@@ -11,22 +11,35 @@ extends CharacterBody2D
 
 @export var duracao_invunerabilidade_apos_dano: float =0.6
 
+@export var dano_ataque: float = 10.0
+@export var duracao_ataque: float = 0.12
+
 var _tempo_esquiva: float = 0.0
 var _tempo_invulneravel: float = 0.0
 var _direcao_olhar: float = 1.0
 var _direcao_esquiva: float = 1.0
 var _vida_atual: float = 0.0
+var _tempo_ataque: float = 0.0
+var _posicao_hitbox_base: float = 0.0
+var _alvos_atingidos: Array[Area2D] = []
 
 @onready var hurtbox: Area2D = $Hurtbox
-
+@onready var hitbox: Area2D = $Hitbox
 
 func _ready() -> void:
 	_vida_atual = vida_maxima
 	hurtbox.area_entered.connect(_ao_entrar_na_hurtbox)
+	_posicao_hitbox_base = absf(hitbox.position.x)
+	hitbox.monitoring = false
+	hitbox.area_entered.connect(_ao_acertar_inimigo)
 	print("Vida inicial: ", _vida_atual)
 
 
 func _physics_process(delta: float) -> void:
+	if _tempo_ataque > 0.0:
+		_tempo_ataque = maxf(_tempo_ataque - delta , 0.0)
+		if _tempo_ataque == 0.0:
+			hitbox.set_deferred("monitoring", false)
 	if _tempo_invulneravel > 0.0:
 		_tempo_invulneravel = maxf(_tempo_invulneravel - delta, 0.0)
 
@@ -55,6 +68,10 @@ func _processar_controles_normais(delta: float) -> void:
 		_tempo_esquiva = duracao_esquiva
 		_tempo_invulneravel = duracao_esquiva
 		velocity.x = _direcao_esquiva * velocidade_esquiva
+		return
+
+	if Input.is_action_just_pressed("ataque_leve") and is_on_floor() and _tempo_ataque <= 0.0:
+		_iniciar_ataque()
 		return
 
 	if Input.is_action_just_pressed("pular") and is_on_floor():
@@ -88,3 +105,23 @@ func _ao_entrar_na_hurtbox(area: Area2D) -> void:
 	print("Golpe recebido. Vida: ", _vida_atual, " / ", vida_maxima)
 	
 	_tempo_invulneravel = duracao_invunerabilidade_apos_dano
+	
+func _iniciar_ataque() -> void:
+	_alvos_atingidos.clear()
+	hitbox.position.x = _posicao_hitbox_base * _direcao_olhar
+	_tempo_ataque = duracao_ataque
+	hitbox.set_deferred("monitoring", true)
+	
+	
+func _ao_acertar_inimigo(area: Area2D) -> void:
+	if not area.is_in_group("hurtbox_inimigo"):
+		return
+		
+	if area in _alvos_atingidos:
+		return
+		
+	_alvos_atingidos.append(area)
+	
+	var alvo: Node = area.get_parent()
+	if alvo.has_method("receber_dano"):
+		alvo.call("receber_dano", dano_ataque)	
