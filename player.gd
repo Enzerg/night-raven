@@ -9,6 +9,8 @@ extends CharacterBody2D
 @export var vida_maxima: float = 100.0
 @export var dano_teste: float = 10.0
 
+@export var duracao_invunerabilidade_apos_dano: float =0.6
+
 var _tempo_esquiva: float = 0.0
 var _tempo_invulneravel: float = 0.0
 var _direcao_olhar: float = 1.0
@@ -84,3 +86,5 @@ func _ao_entrar_na_hurtbox(area: Area2D) -> void:
 
 	_vida_atual = maxf(_vida_atual - dano_teste, 0.0)
 	print("Golpe recebido. Vida: ", _vida_atual, " / ", vida_maxima)
+	
+	_tempo_invulneravel = duracao_invunerabilidade_apos_dano
