@@ -23,6 +23,7 @@ var _tempo_invulneravel: float = 0.0
 var _direcao_olhar: float = 1.0
 var _direcao_esquiva: float = 1.0
 var _vida_atual: float = 0.0
+var _cor_visual_original: Color
 var _fase_ataque: int = FaseAtaque.NENHUMA
 var _tempo_fase_ataque: float = 0.0
 var _posicao_hitbox_base: float = 0.0
@@ -30,9 +31,11 @@ var _alvos_atingidos: Array[Area2D] = []
 
 @onready var hurtbox: Area2D = $Hurtbox
 @onready var hitbox: Area2D = $Hitbox
+@onready var visual: ColorRect = $Visual
 
 func _ready() -> void:
 	_vida_atual = vida_maxima
+	_cor_visual_original = visual.color
 	hurtbox.area_entered.connect(_ao_entrar_na_hurtbox)
 	_posicao_hitbox_base = absf(hitbox.position.x)
 	hitbox.monitoring = false
@@ -139,20 +142,24 @@ func _mudar_fase_ataque(nova_fase: int) -> void:
 		FaseAtaque.NENHUMA:
 			_tempo_fase_ataque = 0.0
 			hitbox.set_deferred("monitoring", false)
+			visual.color = _cor_visual_original
 
 		FaseAtaque.INICIO:
 			_tempo_fase_ataque = duracao_inicio
 			hitbox.set_deferred("monitoring", false)
+			visual.color = Color(1.0, 0.55, 0.1, 1.0)
 			print("Ataque: INICIO")
 
 		FaseAtaque.ATIVO:
 			_tempo_fase_ataque = duracao_ativo
 			hitbox.set_deferred("monitoring", true)
+			visual.color = Color(1.0, 0.15, 0.15, 1.0)
 			print("Ataque: ATIVO")
 
 		FaseAtaque.RECUPERACAO:
 			_tempo_fase_ataque = duracao_recuperacao
 			hitbox.set_deferred("monitoring", false)
+			visual.color = Color(0.25, 0.65, 1.0, 1.0)
 			print("Ataque: RECUPERACAO")
 	
 	
