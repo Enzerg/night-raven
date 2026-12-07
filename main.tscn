@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://c1fikecca25bo"]
 
 [ext_resource type="Script" uid="uid://brmhh1n85ykkd" path="res://player.gd" id="1_ig7tw"]
-[ext_resource type="Script" uid="uid://b53y0gsp67csg" path="res://dummy.gd" id="2_0xm2m"]
+[ext_resource type="Script" path="res://vekor.gd" id="2_0xm2m"]
+[ext_resource type="Script" path="res://hud.gd" id="3_hud"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5nqf8"]
 radius = 12.0
@@ -27,7 +28,7 @@ size = Vector2(32, 48)
 
 [node name="Main" type="Node2D" unique_id=431180604]
 
-[node name="Player" type="CharacterBody2D" parent="." unique_id=1718643182]
+[node name="Player" type="CharacterBody2D" parent="." unique_id=1718643182 groups=["jogador"]]
 script = ExtResource("1_ig7tw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1446742492]
@@ -41,6 +42,8 @@ offset_bottom = 24.0
 offset_transform_position = Vector2(-12, -24)
 
 [node name="Hurtbox" type="Area2D" parent="Player" unique_id=726866792]
+collision_layer = 1
+collision_mask = 8
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/Hurtbox" unique_id=364984774]
 shape = SubResource("RectangleShape2D_5nqf8")
@@ -68,6 +71,8 @@ offset_transform_position = Vector2(-576, -16)
 
 [node name="GolpeTeste" type="Area2D" parent="." unique_id=101654863 groups=["golpe_teste"]]
 position = Vector2(900, 520)
+collision_layer = 8
+collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="GolpeTeste" unique_id=722790434]
 position = Vector2(400, 520)
@@ -80,23 +85,89 @@ offset_right = 424.0
 offset_bottom = 544.0
 color = Color(0.87563205, 0, 0.11166792, 1)
 
-[node name="Dummy" type="StaticBody2D" parent="." unique_id=1888331742]
+[node name="Vekor" type="CharacterBody2D" parent="." unique_id=1888331742]
 position = Vector2(647, 518)
 script = ExtResource("2_0xm2m")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Dummy" unique_id=1252460574]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Vekor" unique_id=1252460574]
 shape = SubResource("RectangleShape2D_lj4b8")
 
-[node name="Visual" type="ColorRect" parent="Dummy" unique_id=1784958643]
+[node name="Visual" type="ColorRect" parent="Vekor" unique_id=1784958643]
 offset_left = -12.0
 offset_top = -24.0
 offset_right = 12.0
 offset_bottom = 24.0
 metadata/_edit_use_anchors_ = true
 
-[node name="Hurtbox" type="Area2D" parent="Dummy" unique_id=44086857 groups=["hurtbox_inimigo"]]
+[node name="Hurtbox" type="Area2D" parent="Vekor" unique_id=44086857 groups=["hurtbox_inimigo"]]
 collision_layer = 4
 collision_mask = 0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Dummy/Hurtbox" unique_id=1148967322]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Vekor/Hurtbox" unique_id=1148967322]
 shape = SubResource("RectangleShape2D_a3hwu")
+
+[node name="Hitbox" type="Area2D" parent="Vekor" groups=["golpe_inimigo"]]
+position = Vector2(30, 0)
+collision_layer = 8
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Vekor/Hitbox"]
+shape = SubResource("RectangleShape2D_7gi2t")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+layer = 1
+script = ExtResource("3_hud")
+
+[node name="TextoVidaJogador" type="Label" parent="HUD"]
+offset_left = 24.0
+offset_top = 20.0
+offset_right = 264.0
+offset_bottom = 42.0
+text = "VIDA: 100 / 100"
+
+[node name="BarraVidaJogador" type="ProgressBar" parent="HUD"]
+offset_left = 24.0
+offset_top = 44.0
+offset_right = 264.0
+offset_bottom = 68.0
+show_percentage = false
+value = 100.0
+
+[node name="TextoVidaVekor" type="Label" parent="HUD"]
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -264.0
+offset_top = 20.0
+offset_right = -24.0
+offset_bottom = 42.0
+text = "VEKOR: 100 / 100"
+
+[node name="BarraVidaVekor" type="ProgressBar" parent="HUD"]
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -264.0
+offset_top = 44.0
+offset_right = -24.0
+offset_bottom = 68.0
+show_percentage = false
+value = 100.0
+
+[node name="TextoPoiseVekor" type="Label" parent="HUD"]
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -264.0
+offset_top = 74.0
+offset_right = -24.0
+offset_bottom = 96.0
+text = "POISE: 30 / 30"
+
+[node name="BarraPoiseVekor" type="ProgressBar" parent="HUD"]
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -264.0
+offset_top = 98.0
+offset_right = -24.0
+offset_bottom = 122.0
+show_percentage = false
+max_value = 30.0
+value = 30.0
