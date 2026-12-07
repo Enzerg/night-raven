@@ -3,13 +3,14 @@
 [ext_resource type="Script" uid="uid://brmhh1n85ykkd" path="res://player.gd" id="1_ig7tw"]
 [ext_resource type="Script" path="res://vekor.gd" id="2_0xm2m"]
 [ext_resource type="Script" path="res://hud.gd" id="3_hud"]
+[ext_resource type="SpriteFrames" path="res://art/sprites/personagem/personagem_frames.tres" id="4_player_frames"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5nqf8"]
-radius = 12.0
-height = 48.0
+radius = 14.0
+height = 64.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5nqf8"]
-size = Vector2(32, 48)
+size = Vector2(36, 64)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7gi2t"]
 size = Vector2(48, 32)
@@ -34,12 +35,12 @@ script = ExtResource("1_ig7tw")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1446742492]
 shape = SubResource("CapsuleShape2D_5nqf8")
 
-[node name="Visual" type="ColorRect" parent="Player" unique_id=2059177438]
-offset_left = -12.0
-offset_top = -24.0
-offset_right = 12.0
-offset_bottom = 24.0
-offset_transform_position = Vector2(-12, -24)
+[node name="Visual" type="AnimatedSprite2D" parent="Player" unique_id=2059177438]
+sprite_frames = ExtResource("4_player_frames")
+animation = &"parado"
+position = Vector2(0, -10)
+scale = Vector2(0.75, 0.75)
+texture_filter = 1
 
 [node name="Hurtbox" type="Area2D" parent="Player" unique_id=726866792]
 collision_layer = 1
