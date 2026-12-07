@@ -1,5 +1,7 @@
 extends CharacterBody2D
 
+enum FaseAtaque { NENHUMA, INICIO, ATIVO, RECUPERACAO }
+
 @export var velocidade: float = 220.0
 @export var gravidade: float = 1200.0
 @export var forca_pulo: float = 420.0
@@ -12,14 +14,17 @@ extends CharacterBody2D
 @export var duracao_invunerabilidade_apos_dano: float =0.6
 
 @export var dano_ataque: float = 10.0
-@export var duracao_ataque: float = 0.12
+@export var duracao_inicio: float = 0.15
+@export var duracao_ativo: float = 0.12
+@export var duracao_recuperacao: float = 0.30
 
 var _tempo_esquiva: float = 0.0
 var _tempo_invulneravel: float = 0.0
 var _direcao_olhar: float = 1.0
 var _direcao_esquiva: float = 1.0
 var _vida_atual: float = 0.0
-var _tempo_ataque: float = 0.0
+var _fase_ataque: int = FaseAtaque.NENHUMA
+var _tempo_fase_ataque: float = 0.0
 var _posicao_hitbox_base: float = 0.0
 var _alvos_atingidos: Array[Area2D] = []
 
@@ -36,10 +41,8 @@ func _ready() -> void:
 
 
 func _physics_process(delta: float) -> void:
-	if _tempo_ataque > 0.0:
-		_tempo_ataque = maxf(_tempo_ataque - delta , 0.0)
-		if _tempo_ataque == 0.0:
-			hitbox.set_deferred("monitoring", false)
+	_processar_fase_ataque(delta)
+
 	if _tempo_invulneravel > 0.0:
 		_tempo_invulneravel = maxf(_tempo_invulneravel - delta, 0.0)
 
@@ -70,7 +73,7 @@ func _processar_controles_normais(delta: float) -> void:
 		velocity.x = _direcao_esquiva * velocidade_esquiva
 		return
 
-	if Input.is_action_just_pressed("ataque_leve") and is_on_floor() and _tempo_ataque <= 0.0:
+	if Input.is_action_just_pressed("ataque_leve") and is_on_floor() and _fase_ataque == FaseAtaque.NENHUMA:
 		_iniciar_ataque()
 		return
 
@@ -109,8 +112,48 @@ func _ao_entrar_na_hurtbox(area: Area2D) -> void:
 func _iniciar_ataque() -> void:
 	_alvos_atingidos.clear()
 	hitbox.position.x = _posicao_hitbox_base * _direcao_olhar
-	_tempo_ataque = duracao_ataque
-	hitbox.set_deferred("monitoring", true)
+	_mudar_fase_ataque(FaseAtaque.INICIO)
+
+
+func _processar_fase_ataque(delta: float) -> void:
+	if _fase_ataque == FaseAtaque.NENHUMA:
+		return
+
+	_tempo_fase_ataque -= delta
+	if _tempo_fase_ataque > 0.0:
+		return
+
+	match _fase_ataque:
+		FaseAtaque.INICIO:
+			_mudar_fase_ataque(FaseAtaque.ATIVO)
+		FaseAtaque.ATIVO:
+			_mudar_fase_ataque(FaseAtaque.RECUPERACAO)
+		FaseAtaque.RECUPERACAO:
+			_mudar_fase_ataque(FaseAtaque.NENHUMA)
+
+
+func _mudar_fase_ataque(nova_fase: int) -> void:
+	_fase_ataque = nova_fase
+
+	match nova_fase:
+		FaseAtaque.NENHUMA:
+			_tempo_fase_ataque = 0.0
+			hitbox.set_deferred("monitoring", false)
+
+		FaseAtaque.INICIO:
+			_tempo_fase_ataque = duracao_inicio
+			hitbox.set_deferred("monitoring", false)
+			print("Ataque: INICIO")
+
+		FaseAtaque.ATIVO:
+			_tempo_fase_ataque = duracao_ativo
+			hitbox.set_deferred("monitoring", true)
+			print("Ataque: ATIVO")
+
+		FaseAtaque.RECUPERACAO:
+			_tempo_fase_ataque = duracao_recuperacao
+			hitbox.set_deferred("monitoring", false)
+			print("Ataque: RECUPERACAO")
 	
 	
 func _ao_acertar_inimigo(area: Area2D) -> void:
