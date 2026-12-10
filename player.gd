@@ -5,6 +5,22 @@ signal vida_atualizada(atual: float, maxima: float)
 enum FaseAtaque { NENHUMA, INICIO, ATIVO, RECUPERACAO }
 enum TipoAtaque { NENHUM, LEVE, PESADO }
 
+const ANIMACOES_COMBO: Array[StringName] = [&"ataque_leve_1", &"ataque_leve_2", &"ataque_leve_3"]
+# Índices do primeiro quadro de corte e do primeiro quadro de recuperação.
+const QUADROS_ATAQUE := {
+	&"ataque_leve_1": Vector2i(3, 7),
+	&"ataque_leve_2": Vector2i(7, 11),
+	&"ataque_leve_3": Vector2i(5, 8),
+	&"ataque_pesado": Vector2i(3, 5),
+}
+const AJUSTE_SPRITE := Vector2(25.0, -17.0)
+const DURACAO_FRENAGEM := 0.18
+const DURACAO_PREPARACAO_PULO := 0.083
+const DURACAO_ANIMACAO_REBOTE := 0.42
+const DURACAO_ATERRISSAGEM := 0.20
+const RITMO_RECUPERACAO_ENCADEADA := 1.6
+const RITMO_PREPARACAO_ENCADEADA := 1.5
+
 @export var velocidade: float = 160.0
 @export var velocidade_corrida: float = 240.0
 @export var janela_toque_corrida: float = 0.28
@@ -23,9 +39,6 @@ enum TipoAtaque { NENHUM, LEVE, PESADO }
 @export var duracao_invunerabilidade_apos_dano: float =0.6
 
 @export var dano_ataque: float = 10.0
-@export var duracao_inicio: float = 0.15
-@export var duracao_ativo: float = 0.12
-@export var duracao_recuperacao: float = 0.30
 @export var dano_ataque_pesado: float = 25.0
 @export var duracao_inicio_pesado: float = 0.25
 @export var duracao_ativo_pesado: float = 0.18
@@ -46,18 +59,26 @@ var _correndo: bool = false
 var _tempo_impulso_pulo_parede: float = 0.0
 var _direcao_impulso_pulo_parede: float = 0.0
 var _pulo_parede_ativo: bool = false
+var _seta_parede_anterior: float = 0.0
+var _tempo_animacao_rebote: float = 0.0
+var _tempo_preparacao_pulo: float = 0.0
+var _tempo_aterrissagem: float = 0.0
+var _freando_corrida: bool = false
 var _deslizando_parede: bool = false
 var _normal_parede_deslize: Vector2 = Vector2.ZERO
 var _direcao_olhar: float = 1.0
 var _direcao_esquiva: float = 1.0
 var _vida_atual: float = 0.0
-var _cor_visual_original: Color
 var _fase_ataque: int = FaseAtaque.NENHUMA
 var _tipo_ataque: int = TipoAtaque.NENHUM
 var _combo_leve: int = 0
 var _proximo_golpe_enfileirado: bool = false
+var _animacao_ataque: StringName
+var _direcao_ataque: float = 1.0
+var _duracoes_golpe: Vector3
 var _tempo_fase_ataque: float = 0.0
-var _posicao_hitbox_base: float = 0.0
+var _forma_hitbox: RectangleShape2D
+var _posicao_visual_base: Vector2
 var _alvos_atingidos: Array[Area2D] = []
 
 @onready var hurtbox: Area2D = $Hurtbox
@@ -67,72 +88,154 @@ var _alvos_atingidos: Array[Area2D] = []
 func _ready() -> void:
 	_vida_atual = vida_maxima
 	vida_atualizada.emit(_vida_atual, vida_maxima)
-	_cor_visual_original = visual.modulate
+	_posicao_visual_base = visual.position
 	hurtbox.area_entered.connect(_ao_entrar_na_hurtbox)
-	_posicao_hitbox_base = absf(hitbox.position.x)
+	var colisao_hitbox: CollisionShape2D = $Hitbox/CollisionShape2D
+	_forma_hitbox = colisao_hitbox.shape.duplicate() as RectangleShape2D
+	colisao_hitbox.shape = _forma_hitbox
 	hitbox.monitoring = false
 	hitbox.area_entered.connect(_ao_acertar_inimigo)
+	_alinhar_folha_sprite(_direcao_olhar)
 	print("Vida inicial: ", _vida_atual)
 
 
 func _physics_process(delta: float) -> void:
+	if _tipo_ataque == TipoAtaque.LEVE and _combo_leve < 3 and Input.is_action_just_pressed("ataque_leve"):
+		_proximo_golpe_enfileirado = true
 	_processar_fase_ataque(delta)
-	if is_on_floor():
+	var estava_no_chao: bool = is_on_floor()
+	if estava_no_chao:
 		_pulo_parede_ativo = false
+		_seta_parede_anterior = 0.0
 		_tempo_impulso_pulo_parede = 0.0
 		_deslizando_parede = false
 		_normal_parede_deslize = Vector2.ZERO
+	_tempo_animacao_rebote = maxf(_tempo_animacao_rebote - delta, 0.0)
+	_tempo_aterrissagem = maxf(_tempo_aterrissagem - delta, 0.0)
 
 	if _tempo_invulneravel > 0.0:
 		_tempo_invulneravel = maxf(_tempo_invulneravel - delta, 0.0)
 
 	if _tempo_esquiva > 0.0:
 		_correndo = false
+		_freando_corrida = false
 		_processar_esquiva(delta)
 	else:
 		_processar_controles_normais(delta)
 
-	_atualizar_animacao()
+	var estava_caindo: bool = velocity.y > 0.0
 	move_and_slide()
+	if not estava_no_chao and estava_caindo and is_on_floor():
+		if visual.animation == &"pulo_queda" or visual.animation == &"rebote_parede":
+			_tempo_aterrissagem = DURACAO_ATERRISSAGEM
+	_atualizar_animacao()
 
 
 func _atualizar_animacao() -> void:
-	if _tempo_esquiva > 0.0:
-		visual.flip_h = _direcao_esquiva < 0.0
-		if visual.animation != &"esquiva" or not visual.is_playing():
-			visual.play("esquiva")
+	if _fase_ataque != FaseAtaque.NENHUMA:
+		_atualizar_animacao_ataque()
 		return
 
-	if _deslizando_parede:
-		visual.flip_h = _direcao_olhar < 0.0
-		if visual.animation != &"deslizar_parede" or not visual.is_playing():
-			visual.play("deslizar_parede")
+	visual.position = _posicao_visual_base
+	if _tempo_esquiva > 0.0:
+		visual.flip_h = _direcao_esquiva < 0.0
+		_mostrar_progresso(&"esquiva", 1.0 - _tempo_esquiva / duracao_esquiva)
+		return
+
+	_alinhar_folha_sprite(_direcao_olhar)
+	if _tempo_preparacao_pulo > 0.0:
+		_mostrar_progresso(&"preparar_pulo", 1.0 - _tempo_preparacao_pulo / DURACAO_PREPARACAO_PULO)
 		return
 
 	if not is_on_floor():
-		var direcao_animacao_pulo: float = _direcao_impulso_pulo_parede if _pulo_parede_ativo else _direcao_olhar
-		visual.flip_h = direcao_animacao_pulo < 0.0
-		var animacao_pulo: StringName = &"rebote_parede" if _pulo_parede_ativo else &"pulo"
-		if visual.animation != animacao_pulo:
-			visual.play(animacao_pulo)
+		_atualizar_animacao_no_ar()
 		return
 
+	if _tempo_aterrissagem > 0.0:
+		_mostrar_progresso(&"aterrissar", 1.0 - _tempo_aterrissagem / DURACAO_ATERRISSAGEM)
+		return
+
+	if _freando_corrida:
+		if visual.animation == &"corrida":
+			visual.play("frenagem", 1.5)
+		if visual.animation == &"frenagem" and visual.is_playing():
+			return
+
 	if absf(velocity.x) > 1.0:
-		visual.flip_h = velocity.x < 0.0
+		_alinhar_folha_sprite(signf(velocity.x))
 		var animacao_movimento: StringName = &"corrida" if _correndo else &"andar"
 		if visual.animation != animacao_movimento or not visual.is_playing():
 			visual.play(animacao_movimento)
 		return
 
-	visual.flip_h = _direcao_olhar < 0.0
-	if visual.animation == &"esquiva" and visual.is_playing():
-		return
-	elif visual.animation == &"andar" or visual.animation == &"corrida":
-		visual.play("frenagem")
-	elif visual.animation == &"frenagem" and visual.is_playing():
-		return
-	elif visual.animation != &"parado" or not visual.is_playing():
+	if visual.animation != &"parado" or not visual.is_playing():
 		visual.play("parado")
+
+
+func _atualizar_animacao_no_ar() -> void:
+	if _deslizando_parede:
+		_alinhar_folha_sprite(_direcao_olhar, 6.0)
+		if visual.animation != &"agarrar_parede" and visual.animation != &"deslizar_parede":
+			visual.play("agarrar_parede")
+		elif not visual.is_playing():
+			visual.play("deslizar_parede")
+	elif _tempo_animacao_rebote > 0.0:
+		# O desenho começa orientado para a parede da direita e vira ao longo do rebote.
+		var progresso: float = 1.0 - _tempo_animacao_rebote / DURACAO_ANIMACAO_REBOTE
+		_alinhar_folha_sprite(-_direcao_impulso_pulo_parede, lerpf(12.0, 33.0, progresso))
+		_mostrar_progresso(&"rebote_parede", progresso)
+	elif velocity.y < 0.0:
+		_mostrar_progresso(&"pulo_subida", 1.0 + velocity.y / maxf(forca_pulo, 1.0))
+	else:
+		_mostrar_progresso(&"pulo_queda", velocity.y / maxf(forca_pulo * 0.45, 1.0))
+
+
+func _duracao_quadros(animacao: StringName, primeiro: int, limite: int) -> float:
+	var total: float = 0.0
+	for quadro in range(primeiro, limite):
+		total += visual.sprite_frames.get_frame_duration(animacao, quadro)
+	return total
+
+
+func _mostrar_progresso(animacao: StringName, progresso: float, primeiro: int = 0, limite: int = -1) -> void:
+	if limite < 0:
+		limite = visual.sprite_frames.get_frame_count(animacao)
+
+	if visual.animation != animacao:
+		visual.animation = animacao
+		visual.pause()
+
+	var restante: float = clampf(progresso, 0.0, 0.9999) * _duracao_quadros(animacao, primeiro, limite)
+	for quadro in range(primeiro, limite):
+		var duracao: float = visual.sprite_frames.get_frame_duration(animacao, quadro)
+		if restante < duracao or quadro == limite - 1:
+			visual.set_frame_and_progress(quadro, clampf(restante / duracao, 0.0, 1.0))
+			return
+		restante -= duracao
+
+
+func _alinhar_folha_sprite(direcao: float, ajuste_x: float = AJUSTE_SPRITE.x) -> void:
+	visual.flip_h = direcao < 0.0
+	var ajuste: Vector2 = Vector2(ajuste_x * direcao, AJUSTE_SPRITE.y)
+	visual.position = _posicao_visual_base + ajuste * visual.scale
+
+
+func _atualizar_animacao_ataque() -> void:
+	_alinhar_folha_sprite(_direcao_ataque)
+
+	var cortes: Vector2i = QUADROS_ATAQUE[_animacao_ataque]
+	var primeiro: int = 0
+	var limite: int = cortes.x
+	match _fase_ataque:
+		FaseAtaque.ATIVO:
+			primeiro = cortes.x
+			limite = cortes.y
+		FaseAtaque.RECUPERACAO:
+			primeiro = cortes.y
+			limite = visual.sprite_frames.get_frame_count(_animacao_ataque)
+
+	var duracao: float = maxf(_duracoes_golpe[_fase_ataque - 1], 0.001)
+	_mostrar_progresso(_animacao_ataque, 1.0 - _tempo_fase_ataque / duracao, primeiro, limite)
 
 
 func _processar_controles_normais(delta: float) -> void:
@@ -154,15 +257,30 @@ func _processar_controles_normais(delta: float) -> void:
 		_direcao_corrida = 0.0
 
 	var eixo: float = Input.get_axis("mover_esquerda", "mover_direita")
-	_correndo = eixo != 0.0 and signf(eixo) == _direcao_corrida
-	var velocidade_atual: float = velocidade_corrida if _correndo else velocidade
-	velocity.x = eixo * velocidade_atual
-	if _tempo_impulso_pulo_parede > 0.0:
-		_tempo_impulso_pulo_parede = maxf(_tempo_impulso_pulo_parede - delta, 0.0)
-		if _tempo_impulso_pulo_parede > 0.0:
-			velocity.x = _direcao_impulso_pulo_parede * velocidade_pulo_parede
+	if _seta_parede_anterior != 0.0:
+		if signf(eixo) == _seta_parede_anterior:
+			eixo = 0.0
+		else:
+			_seta_parede_anterior = 0.0
 
-	if eixo != 0.0:
+	_correndo = eixo != 0.0 and signf(eixo) == _direcao_corrida
+	_freando_corrida = (
+		eixo == 0.0 and is_on_floor() and _fase_ataque == FaseAtaque.NENHUMA
+		and (visual.animation == &"corrida" or visual.animation == &"frenagem")
+	)
+	var velocidade_atual: float = velocidade_corrida if _correndo else velocidade
+	var velocidade_alvo: float = eixo * velocidade_atual
+	_tempo_impulso_pulo_parede = maxf(_tempo_impulso_pulo_parede - delta, 0.0)
+	if _tempo_impulso_pulo_parede > 0.0:
+		velocity.x = _direcao_impulso_pulo_parede * velocidade_pulo_parede
+	elif _pulo_parede_ativo:
+		velocity.x = move_toward(velocity.x, velocidade_alvo, gravidade * delta)
+	elif _freando_corrida:
+		velocity.x = move_toward(velocity.x, 0.0, velocidade_corrida / DURACAO_FRENAGEM * delta)
+	else:
+		velocity.x = velocidade_alvo
+
+	if eixo != 0.0 and _fase_ataque == FaseAtaque.NENHUMA and _tempo_animacao_rebote <= 0.0:
 		_direcao_olhar = signf(eixo)
 
 	if not is_on_floor():
@@ -170,9 +288,15 @@ func _processar_controles_normais(delta: float) -> void:
 	else:
 		velocity.y = 0.0
 
+	if _tempo_preparacao_pulo > 0.0:
+		_tempo_preparacao_pulo = maxf(_tempo_preparacao_pulo - delta, 0.0)
+		if _tempo_preparacao_pulo <= 0.0:
+			velocity.y = -forca_pulo
+		return
+
 	_deslizando_parede = false
 	_normal_parede_deslize = Vector2.ZERO
-	if not is_on_floor() and _tempo_impulso_pulo_parede <= 0.0 and eixo != 0.0:
+	if not is_on_floor() and _fase_ataque == FaseAtaque.NENHUMA and _tempo_impulso_pulo_parede <= 0.0 and eixo != 0.0:
 		var normal_parede: Vector2 = _obter_normal_parede_na_direcao(signf(eixo))
 		if absf(normal_parede.x) >= 0.5:
 			_deslizando_parede = true
@@ -180,7 +304,8 @@ func _processar_controles_normais(delta: float) -> void:
 			_direcao_olhar = signf(eixo)
 			velocity.y = clampf(velocity.y, 0.0, velocidade_deslize_parede)
 
-	if Input.is_action_just_pressed("esquivar") and is_on_floor():
+	var pode_esquivar: bool = _fase_ataque == FaseAtaque.NENHUMA or _fase_ataque == FaseAtaque.RECUPERACAO
+	if pode_esquivar and Input.is_action_just_pressed("esquivar") and is_on_floor():
 		if _fase_ataque == FaseAtaque.RECUPERACAO:
 			_encerrar_ataque()
 			print("Recuperação cancelada pela esquiva")
@@ -191,24 +316,39 @@ func _processar_controles_normais(delta: float) -> void:
 		velocity.x = _direcao_esquiva * velocidade_esquiva
 		return
 
-	if _fase_ataque == FaseAtaque.NENHUMA and is_on_floor():
-		if Input.is_action_just_pressed("ataque_pesado"):
-			_iniciar_ataque_pesado()
-			return
-		if Input.is_action_just_pressed("ataque_leve"):
-			_iniciar_combo_leve()
-			return
-	elif _tipo_ataque == TipoAtaque.LEVE and _combo_leve < 3:
-		if Input.is_action_just_pressed("ataque_leve"):
-			_proximo_golpe_enfileirado = true
+	if _fase_ataque == FaseAtaque.NENHUMA:
+		_processar_comando_ataque()
+
+	if _fase_ataque != FaseAtaque.NENHUMA:
+		_aplicar_movimento_ataque()
+		return
 
 	if Input.is_action_just_pressed("pular"):
 		if is_on_floor():
-			velocity.y = -forca_pulo
+			_tempo_preparacao_pulo = DURACAO_PREPARACAO_PULO
 		elif _deslizando_parede:
 			_iniciar_pulo_parede(_normal_parede_deslize)
 		else:
 			_iniciar_pulo_parede()
+
+
+func _processar_comando_ataque() -> void:
+	if not is_on_floor():
+		return
+
+	if Input.is_action_just_pressed("ataque_pesado"):
+		_iniciar_ataque_pesado()
+	elif Input.is_action_just_pressed("ataque_leve"):
+		_iniciar_combo_leve()
+
+
+func _aplicar_movimento_ataque() -> void:
+	velocity.x = 0.0
+	if _fase_ataque != FaseAtaque.ATIVO:
+		return
+
+	var impulso: float = 95.0 if _tipo_ataque == TipoAtaque.PESADO else 75.0
+	velocity.x = _direcao_ataque * impulso
 
 
 func _iniciar_pulo_parede(normal_parede: Vector2 = Vector2.ZERO) -> void:
@@ -216,12 +356,18 @@ func _iniciar_pulo_parede(normal_parede: Vector2 = Vector2.ZERO) -> void:
 		normal_parede = _obter_normal_parede_proxima()
 	if absf(normal_parede.x) < 0.5:
 		return
+	var direcao: float = signf(normal_parede.x)
+	if _tempo_animacao_rebote > 0.0 and direcao == _direcao_impulso_pulo_parede:
+		return
 
 	_deslizando_parede = false
 	_normal_parede_deslize = Vector2.ZERO
-	_direcao_impulso_pulo_parede = signf(normal_parede.x)
+	_direcao_impulso_pulo_parede = direcao
 	_direcao_olhar = _direcao_impulso_pulo_parede
+	var eixo: float = Input.get_axis("mover_esquerda", "mover_direita")
+	_seta_parede_anterior = signf(eixo) if signf(eixo) == -_direcao_impulso_pulo_parede else 0.0
 	_tempo_impulso_pulo_parede = duracao_impulso_pulo_parede
+	_tempo_animacao_rebote = DURACAO_ANIMACAO_REBOTE
 	_pulo_parede_ativo = true
 	_correndo = false
 	velocity.x = _direcao_impulso_pulo_parede * velocidade_pulo_parede
@@ -315,10 +461,17 @@ func _iniciar_combo_leve() -> void:
 
 
 func _iniciar_golpe_leve() -> void:
-	_alvos_atingidos.clear()
-	hitbox.position.x = _posicao_hitbox_base * _direcao_olhar
 	print("Combo leve: golpe ", _combo_leve)
-	_mudar_fase_ataque(FaseAtaque.INICIO)
+	var animacao: StringName = ANIMACOES_COMBO[_combo_leve - 1]
+	var fases: Vector2i = QUADROS_ATAQUE[animacao]
+	var total: int = visual.sprite_frames.get_frame_count(animacao)
+	var fps: float = visual.sprite_frames.get_animation_speed(animacao)
+	var duracoes: Vector3 = Vector3(
+		_duracao_quadros(animacao, 0, fases.x),
+		_duracao_quadros(animacao, fases.x, fases.y),
+		_duracao_quadros(animacao, fases.y, total)
+	) / fps
+	_preparar_golpe(animacao, duracoes, Vector2(60, 38), Vector2(35, 0))
 
 
 func _iniciar_proximo_golpe_leve() -> void:
@@ -329,11 +482,18 @@ func _iniciar_proximo_golpe_leve() -> void:
 
 func _iniciar_ataque_pesado() -> void:
 	_tipo_ataque = TipoAtaque.PESADO
-	_combo_leve = 0
-	_proximo_golpe_enfileirado = false
-	_alvos_atingidos.clear()
-	hitbox.position.x = _posicao_hitbox_base * _direcao_olhar
 	print("Ataque pesado iniciado")
+	var duracoes: Vector3 = Vector3(duracao_inicio_pesado, duracao_ativo_pesado, duracao_recuperacao_pesado)
+	_preparar_golpe(&"ataque_pesado", duracoes, Vector2(74, 46), Vector2(42, 1))
+
+
+func _preparar_golpe(animacao: StringName, duracoes: Vector3, tamanho: Vector2, centro: Vector2) -> void:
+	_animacao_ataque = animacao
+	_duracoes_golpe = duracoes
+	_direcao_ataque = _direcao_olhar
+	_alvos_atingidos.clear()
+	_forma_hitbox.size = tamanho
+	hitbox.position = Vector2(centro.x * _direcao_ataque, centro.y)
 	_mudar_fase_ataque(FaseAtaque.INICIO)
 
 
@@ -348,7 +508,19 @@ func _processar_fase_ataque(delta: float) -> void:
 	if _fase_ataque == FaseAtaque.NENHUMA:
 		return
 
-	_tempo_fase_ataque -= delta
+	var ritmo: float = 1.0
+	if _tipo_ataque == TipoAtaque.LEVE:
+		if _fase_ataque == FaseAtaque.RECUPERACAO and _proximo_golpe_enfileirado:
+			ritmo = RITMO_RECUPERACAO_ENCADEADA
+		elif _fase_ataque == FaseAtaque.INICIO and _combo_leve > 1:
+			ritmo = RITMO_PREPARACAO_ENCADEADA
+
+	var passo: float = delta * ritmo
+	if ritmo > 1.0:
+		# Limita o avanço a um quadro base da folha por atualização de física.
+		passo = minf(passo, 1.0 / visual.sprite_frames.get_animation_speed(_animacao_ataque))
+
+	_tempo_fase_ataque -= passo
 	if _tempo_fase_ataque > 0.0:
 		return
 
@@ -358,7 +530,7 @@ func _processar_fase_ataque(delta: float) -> void:
 		FaseAtaque.ATIVO:
 			_mudar_fase_ataque(FaseAtaque.RECUPERACAO)
 		FaseAtaque.RECUPERACAO:
-			if _tipo_ataque == TipoAtaque.LEVE and _proximo_golpe_enfileirado and _combo_leve < 3:
+			if _proximo_golpe_enfileirado:
 				_iniciar_proximo_golpe_leve()
 			else:
 				_encerrar_ataque()
@@ -366,32 +538,12 @@ func _processar_fase_ataque(delta: float) -> void:
 
 func _mudar_fase_ataque(nova_fase: int) -> void:
 	_fase_ataque = nova_fase
+	_tempo_fase_ataque = 0.0
+	if nova_fase != FaseAtaque.NENHUMA:
+		_tempo_fase_ataque = maxf(_duracoes_golpe[nova_fase - 1], 0.001)
+	hitbox.set_deferred("monitoring", nova_fase == FaseAtaque.ATIVO)
 
-	match nova_fase:
-		FaseAtaque.NENHUMA:
-			_tempo_fase_ataque = 0.0
-			hitbox.set_deferred("monitoring", false)
-			visual.modulate = _cor_visual_original
 
-		FaseAtaque.INICIO:
-			_tempo_fase_ataque = duracao_inicio_pesado if _tipo_ataque == TipoAtaque.PESADO else duracao_inicio
-			hitbox.set_deferred("monitoring", false)
-			visual.modulate = Color(1.0, 0.55, 0.1, 1.0)
-			print("Ataque: INICIO")
-
-		FaseAtaque.ATIVO:
-			_tempo_fase_ataque = duracao_ativo_pesado if _tipo_ataque == TipoAtaque.PESADO else duracao_ativo
-			hitbox.set_deferred("monitoring", true)
-			visual.modulate = Color(1.0, 0.15, 0.15, 1.0)
-			print("Ataque: ATIVO")
-
-		FaseAtaque.RECUPERACAO:
-			_tempo_fase_ataque = duracao_recuperacao_pesado if _tipo_ataque == TipoAtaque.PESADO else duracao_recuperacao
-			hitbox.set_deferred("monitoring", false)
-			visual.modulate = Color(0.25, 0.65, 1.0, 1.0)
-			print("Ataque: RECUPERACAO")
-	
-	
 func _ao_acertar_inimigo(area: Area2D) -> void:
 	if _fase_ataque != FaseAtaque.ATIVO:
 		return
@@ -406,9 +558,10 @@ func _ao_acertar_inimigo(area: Area2D) -> void:
 	
 	var alvo: Node = area.get_parent()
 	if alvo.has_method("receber_dano"):
-		var dano_aplicado: float = dano_ataque_pesado if _tipo_ataque == TipoAtaque.PESADO else dano_ataque
-		var impacto_poise: float = impacto_poise_ataque_pesado if _tipo_ataque == TipoAtaque.PESADO else impacto_poise_ataque
-		var forca_empurrao: float = forca_empurrao_ataque_pesado if _tipo_ataque == TipoAtaque.PESADO else forca_empurrao_ataque
+		var pesado: bool = _tipo_ataque == TipoAtaque.PESADO
+		var dano_aplicado: float = dano_ataque_pesado if pesado else dano_ataque
+		var impacto_poise: float = impacto_poise_ataque_pesado if pesado else impacto_poise_ataque
+		var forca_empurrao: float = forca_empurrao_ataque_pesado if pesado else forca_empurrao_ataque
 		alvo.call("receber_dano", dano_aplicado, impacto_poise, global_position, forca_empurrao)
 
 

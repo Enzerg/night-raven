@@ -1,0 +1,72 @@
+{
+  "formato": "night-raven/encaixes-2d-v1",
+  "coordenadas": "pixels a partir do canto superior esquerdo",
+  "largura": 192,
+  "altura": 160,
+  "pose": "base_neutra",
+  "origem": {
+    "x": 82,
+    "y": 148
+  },
+  "encaixes": {
+    "mao_direita": {
+      "x": 85,
+      "y": 87
+    },
+    "quadril_bainha": {
+      "x": 66,
+      "y": 101
+    },
+    "cintura_calca": {
+      "x": 75,
+      "y": 99
+    },
+    "peito_regata": {
+      "x": 77,
+      "y": 81
+    },
+    "cabeca_cabelo": {
+      "x": 78,
+      "y": 49
+    }
+  },
+  "camadas_de_tras_para_frente": [
+    {
+      "nome": "Corpo",
+      "arquivo": "corpo.png",
+      "funcao": "sprite principal"
+    },
+    {
+      "nome": "Calça",
+      "arquivo": "calca.png",
+      "funcao": "sprite principal"
+    },
+    {
+      "nome": "Regata",
+      "arquivo": "regata.png",
+      "funcao": "sprite principal"
+    },
+    {
+      "nome": "Bainha",
+      "arquivo": "bainha.png",
+      "funcao": "sprite principal"
+    },
+    {
+      "nome": "Espada",
+      "arquivo": "espada.png",
+      "funcao": "sprite principal"
+    },
+    {
+      "nome": "Braço à frente (oclusão)",
+      "arquivo": "oclusao-braco.png",
+      "funcao": "oclusão da mão e do braço, com os mesmos pixels do corpo"
+    },
+    {
+      "nome": "Cabelo",
+      "arquivo": "cabelo.png",
+      "funcao": "sprite principal"
+    }
+  ],
+  "referencia_de_escala": "mesmo quadro de 192 × 160 px dos sprites do protagonista",
+  "nota": "Pose inicial de cadastro. Repita as camadas e registre os pontos de encaixe em cada quadro das animações."
+}

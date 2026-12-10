@@ -1,0 +1,71 @@
+{
+  "formato": "night-raven/encaixes-2d-v1",
+  "pose": "base_neutra",
+  "largura": 192,
+  "altura": 160,
+  "coordenadas": "pixels a partir do canto superior esquerdo",
+  "origem": {
+    "x": 99,
+    "y": 147
+  },
+  "encaixes": {
+    "mao_direita": {
+      "x": 102,
+      "y": 83
+    },
+    "quadril_bainha": {
+      "x": 87,
+      "y": 97
+    },
+    "cintura_calca": {
+      "x": 99,
+      "y": 95
+    },
+    "peito_regata": {
+      "x": 101,
+      "y": 80
+    },
+    "cabeca_cabelo": {
+      "x": 103,
+      "y": 50
+    }
+  },
+  "camadas_de_tras_para_frente": [
+    {
+      "nome": "Corpo",
+      "arquivo": "corpo.png",
+      "funcao": "sprite principal"
+    },
+    {
+      "nome": "Calça",
+      "arquivo": "calca.png",
+      "funcao": "sprite principal"
+    },
+    {
+      "nome": "Regata",
+      "arquivo": "regata.png",
+      "funcao": "sprite principal"
+    },
+    {
+      "nome": "Bainha",
+      "arquivo": "bainha.png",
+      "funcao": "sprite principal"
+    },
+    {
+      "nome": "Espada",
+      "arquivo": "espada.png",
+      "funcao": "sprite principal"
+    },
+    {
+      "nome": "Braço à frente (oclusão)",
+      "arquivo": "oclusao-braco.png",
+      "funcao": "oclusão da mão e do braço com os pixels do corpo"
+    },
+    {
+      "nome": "Cabelo",
+      "arquivo": "cabelo.png",
+      "funcao": "sprite principal"
+    }
+  ],
+  "nota": "Pose da guarda refeita para equipamento modular, com origem e pontos compartilhados."
+}

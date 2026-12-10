@@ -252,7 +252,7 @@ offset_right = 620.0
 offset_bottom = 28.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 16
-text = "Z: ataque leve. Pressione novamente para encaixar até 3 golpes."
+text = "Z: ataque leve. Aperte de novo para encaixar até 3 golpes."
 
 [node name="InstrucaoAtaquePesado" type="Label" parent="."]
 position = Vector2(2780, 332)
@@ -260,7 +260,7 @@ offset_right = 620.0
 offset_bottom = 28.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 16
-text = "X: ataque pesado; causa mais dano, mas demora mais para sair."
+text = "X: ataque forte com duas mãos."
 
 [node name="InstrucaoEsquivaVekor" type="Label" parent="."]
 position = Vector2(2780, 358)
@@ -288,7 +288,7 @@ offset_right = 800.0
 offset_bottom = 116.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 14
-text = "← / → mover | toque 2x e segure para correr | Espaço: pular / pulo na parede\nShift: esquiva | Z: combo leve | X: ataque pesado"
+text = "← / → mover | toque 2x e segure para correr | Espaço: pular / pulo na parede\nShift: esquiva | Z: ataque leve | X: ataque forte"
 
 [node name="FundoClear" type="ColorRect" parent="TutorialHUD"]
 anchor_right = 1.0
