@@ -18,6 +18,7 @@ const DURACAO_FRENAGEM := 0.18
 const DURACAO_PREPARACAO_PULO := 0.083
 const DURACAO_ANIMACAO_REBOTE := 0.42
 const DURACAO_ATERRISSAGEM := 0.20
+const DURACAO_VISUAL_MINIMA_ESQUIVA := 0.30
 const RITMO_RECUPERACAO_ENCADEADA := 1.6
 const RITMO_PREPARACAO_ENCADEADA := 1.5
 
@@ -51,6 +52,7 @@ const RITMO_PREPARACAO_ENCADEADA := 1.5
 @export var impulso_empurrao_recebido: float = 100.0
 
 var _tempo_esquiva: float = 0.0
+var _tempo_animacao_esquiva: float = 0.0
 var _tempo_invulneravel: float = 0.0
 var _janela_toque_esquerda: float = 0.0
 var _janela_toque_direita: float = 0.0
@@ -112,6 +114,7 @@ func _physics_process(delta: float) -> void:
 		_normal_parede_deslize = Vector2.ZERO
 	_tempo_animacao_rebote = maxf(_tempo_animacao_rebote - delta, 0.0)
 	_tempo_aterrissagem = maxf(_tempo_aterrissagem - delta, 0.0)
+	_tempo_animacao_esquiva = maxf(_tempo_animacao_esquiva - delta, 0.0)
 
 	if _tempo_invulneravel > 0.0:
 		_tempo_invulneravel = maxf(_tempo_invulneravel - delta, 0.0)
@@ -136,10 +139,11 @@ func _atualizar_animacao() -> void:
 		_atualizar_animacao_ataque()
 		return
 
-	visual.position = _posicao_visual_base
-	if _tempo_esquiva > 0.0:
-		visual.flip_h = _direcao_esquiva < 0.0
-		_mostrar_progresso(&"esquiva", 1.0 - _tempo_esquiva / duracao_esquiva)
+	var pode_mostrar_esquiva: bool = _tempo_esquiva > 0.0 or (is_on_floor() and _tempo_preparacao_pulo <= 0.0)
+	if _tempo_animacao_esquiva > 0.0 and pode_mostrar_esquiva:
+		_alinhar_folha_sprite(_direcao_esquiva)
+		var duracao_visual: float = maxf(duracao_esquiva, DURACAO_VISUAL_MINIMA_ESQUIVA)
+		_mostrar_progresso(&"esquiva", 1.0 - _tempo_animacao_esquiva / duracao_visual)
 		return
 
 	_alinhar_folha_sprite(_direcao_olhar)
@@ -312,6 +316,7 @@ func _processar_controles_normais(delta: float) -> void:
 
 		_direcao_esquiva = _direcao_olhar
 		_tempo_esquiva = duracao_esquiva
+		_tempo_animacao_esquiva = maxf(duracao_esquiva, DURACAO_VISUAL_MINIMA_ESQUIVA)
 		_tempo_invulneravel = duracao_esquiva
 		velocity.x = _direcao_esquiva * velocidade_esquiva
 		return

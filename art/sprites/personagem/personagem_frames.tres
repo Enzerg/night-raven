@@ -1,12 +1,12 @@
-[gd_resource type="SpriteFrames" load_steps=124 format=3]
+[gd_resource type="SpriteFrames" load_steps=127 format=3]
 
 [ext_resource type="Texture2D" path="res://art/sprites/personagem/caminhada-direita-com-bainha-v1.png" id="Walk"]
 [ext_resource type="Texture2D" path="res://art/sprites/personagem/combo-tres-cortes-2p5d-v4.png" id="Combo"]
-[ext_resource type="Texture2D" path="res://art/sprites/personagem/corrida-e-frenagem-com-bainha-v1.png" id="Run"]
-[ext_resource type="Texture2D" path="res://art/sprites/personagem/pulo-direita-com-bainha-v1.png" id="Jump"]
-[ext_resource type="Texture2D" path="res://art/sprites/personagem/rebote-parede-com-bainha-v2.png" id="Wall"]
+[ext_resource type="Texture2D" path="res://art/sprites/personagem/corrida-e-frenagem-com-bainha-v2.png" id="Run"]
+[ext_resource type="Texture2D" path="res://art/sprites/personagem/pulo-direita-com-bainha-v2.png" id="Jump"]
+[ext_resource type="Texture2D" path="res://art/sprites/personagem/rebote-parede-com-bainha-v3.png" id="Wall"]
 [ext_resource type="Texture2D" path="res://art/sprites/personagem/repouso-direita-com-bainha-v1.png" id="Idle"]
-[ext_resource type="Texture2D" path="res://art/sprites/personagem/esquiva-direita-v1.png" id="7_dodge"]
+[ext_resource type="Texture2D" path="res://art/sprites/personagem/esquiva-direita-com-bainha-v2.png" id="7_dodge"]
 [ext_resource type="Texture2D" path="res://art/sprites/personagem/golpe-pesado-duas-maos-2p5d-v1.png" id="12_pesado"]
 
 [sub_resource type="AtlasTexture" id="Walk_1"]
@@ -419,23 +419,35 @@ region = Rect2(1344, 0, 192, 160)
 
 [sub_resource type="AtlasTexture" id="Dodge_1"]
 atlas = ExtResource("7_dodge")
-region = Rect2(96, 0, 96, 112)
+region = Rect2(0, 0, 192, 160)
 
 [sub_resource type="AtlasTexture" id="Dodge_2"]
 atlas = ExtResource("7_dodge")
-region = Rect2(192, 0, 96, 112)
+region = Rect2(192, 0, 192, 160)
 
 [sub_resource type="AtlasTexture" id="Dodge_3"]
 atlas = ExtResource("7_dodge")
-region = Rect2(288, 0, 96, 112)
+region = Rect2(384, 0, 192, 160)
+
+[sub_resource type="AtlasTexture" id="Dodge_4"]
+atlas = ExtResource("7_dodge")
+region = Rect2(576, 0, 192, 160)
 
 [sub_resource type="AtlasTexture" id="Dodge_5"]
 atlas = ExtResource("7_dodge")
-region = Rect2(480, 0, 96, 112)
+region = Rect2(768, 0, 192, 160)
 
 [sub_resource type="AtlasTexture" id="Dodge_6"]
 atlas = ExtResource("7_dodge")
-region = Rect2(576, 0, 96, 112)
+region = Rect2(960, 0, 192, 160)
+
+[sub_resource type="AtlasTexture" id="Dodge_7"]
+atlas = ExtResource("7_dodge")
+region = Rect2(1152, 0, 192, 160)
+
+[sub_resource type="AtlasTexture" id="Dodge_8"]
+atlas = ExtResource("7_dodge")
+region = Rect2(1344, 0, 192, 160)
 
 [sub_resource type="AtlasTexture" id="Heavy_0"]
 atlas = ExtResource("12_pesado")
@@ -707,24 +719,33 @@ animations = [{
 "speed": 24.0
 }, {
 "frames": [{
-"duration": 1.0,
+"duration": 2.0,
 "texture": SubResource("Dodge_1")
 }, {
-"duration": 1.0,
+"duration": 2.0,
 "texture": SubResource("Dodge_2")
 }, {
 "duration": 1.0,
 "texture": SubResource("Dodge_3")
 }, {
 "duration": 1.0,
+"texture": SubResource("Dodge_4")
+}, {
+"duration": 2.0,
 "texture": SubResource("Dodge_5")
 }, {
-"duration": 1.0,
+"duration": 2.0,
 "texture": SubResource("Dodge_6")
+}, {
+"duration": 3.0,
+"texture": SubResource("Dodge_7")
+}, {
+"duration": 2.0,
+"texture": SubResource("Dodge_8")
 }],
 "loop": false,
 "name": &"esquiva",
-"speed": 20.0
+"speed": 24.0
 }, {
 "frames": [{
 "duration": 4.0,
