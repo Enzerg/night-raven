@@ -20,6 +20,7 @@ const DURACAO_ANIMACAO_REBOTE := 0.42
 const DURACAO_ATERRISSAGEM := 0.20
 const DURACAO_VISUAL_MINIMA_ESQUIVA := 0.30
 const RITMO_RECUPERACAO_ENCADEADA := 1.6
+const RITMO_PREPARACAO_PRIMEIRO_GOLPE := 1.4
 const RITMO_PREPARACAO_ENCADEADA := 1.5
 
 @export var velocidade: float = 160.0
@@ -517,8 +518,8 @@ func _processar_fase_ataque(delta: float) -> void:
 	if _tipo_ataque == TipoAtaque.LEVE:
 		if _fase_ataque == FaseAtaque.RECUPERACAO and _proximo_golpe_enfileirado:
 			ritmo = RITMO_RECUPERACAO_ENCADEADA
-		elif _fase_ataque == FaseAtaque.INICIO and _combo_leve > 1:
-			ritmo = RITMO_PREPARACAO_ENCADEADA
+		elif _fase_ataque == FaseAtaque.INICIO:
+			ritmo = RITMO_PREPARACAO_PRIMEIRO_GOLPE if _combo_leve == 1 else RITMO_PREPARACAO_ENCADEADA
 
 	var passo: float = delta * ritmo
 	if ritmo > 1.0:

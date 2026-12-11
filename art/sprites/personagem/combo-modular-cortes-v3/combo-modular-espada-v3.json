@@ -1,0 +1,4505 @@
+{
+  "author_company": "",
+  "author_contact": "",
+  "author_display_name": "",
+  "author_real_name": "",
+  "brushes": [],
+  "color_mode": 5,
+  "current_frame": 4,
+  "current_layer": 10,
+  "export_profile": {
+    "crop_mode": "0",
+    "current_tab": "1",
+    "direction": "0",
+    "directory_path": "\"D:\\\\Projetos\\\\night-raven\\\\art\\\\sprites\\\\personagem\\\\combo-modular-cortes-v3\"",
+    "erase_unselected_area": "false",
+    "export_json": "true",
+    "export_layers": "0",
+    "file_format": "0",
+    "file_name": "\"combo-modular-espada-v3\"",
+    "frame_current_tag": "0",
+    "include_tag_in_filename": "false",
+    "interpolation": "0",
+    "lines_count": "1",
+    "new_dir_for_each_frame_tag": "false",
+    "number_of_digits": "4",
+    "number_of_frames": "33",
+    "orientation": "0",
+    "repeat_count": "0",
+    "resize": "100",
+    "save_quality": "0.75",
+    "separator_character": "\"_\"",
+    "sheet_layers_as_separate_files": "false",
+    "split_layers": "false"
+  },
+  "fps": 24,
+  "frames": [
+    {
+      "duration": 10,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 3,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 3,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 1,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 1,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 2,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 2,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 1,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 1,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 2,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 1,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 1,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 1,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 2,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 2,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 3,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 2,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 3,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 1,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 1,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 1,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 1,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 4,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 3,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 3,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 3,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 12,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 4,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 3,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 11,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 5,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 4,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    },
+    {
+      "duration": 11,
+      "metadata": {},
+      "cels": [
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        },
+        {
+          "image_size": "Vector2i(192, 160)",
+          "metadata": {},
+          "offset": "(0, 0)",
+          "opacity": 1,
+          "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+          "z_index": 0
+        }
+      ]
+    }
+  ],
+  "guides": [],
+  "include_blended_images": false,
+  "layers": [
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "hair_back",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    },
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "body_base",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    },
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "body_details",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    },
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "lower_clothing",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    },
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "boots",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    },
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "upper_clothing",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    },
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "armor",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    },
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "belt",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    },
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "scabbard",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    },
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "accessories",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    },
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "weapon",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    },
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "arms_in_front",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    },
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "face",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    },
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "hair_front",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    },
+    {
+      "animated_params": "Dictionary[String, Dictionary]({\n\"opacity\": {}\n})",
+      "blend_mode": 0,
+      "clipping_mask": false,
+      "effects": [],
+      "locked": false,
+      "metadata": {},
+      "name": "attack_fx",
+      "new_cels_linked": false,
+      "opacity": 1,
+      "parent": -1,
+      "type": 0,
+      "ui_color": "(0.0, 0.0, 0.0, 0.0)",
+      "use_cel_image_for_effects": false,
+      "visible": true
+    }
+  ],
+  "license": "",
+  "metadata": {},
+  "next_keyframe_id": 0,
+  "palettes": [],
+  "pixelorama_version": "v1.2.4-stable",
+  "project_current_palette_name": "",
+  "pxo_version": 8,
+  "reference_images": [],
+  "size_x": 192,
+  "size_y": 160,
+  "symmetry_points": [
+    95,
+    79
+  ],
+  "tags": [
+    {
+      "name": "Idle_Entry",
+      "from": 1,
+      "to": 2,
+      "color": "93a7a5ff"
+    },
+    {
+      "name": "Attack_01",
+      "from": 3,
+      "to": 8,
+      "color": "a88198ff"
+    },
+    {
+      "name": "Attack_02",
+      "from": 9,
+      "to": 16,
+      "color": "779ab3ff"
+    },
+    {
+      "name": "Attack_03",
+      "from": 17,
+      "to": 26,
+      "color": "cd8a7dff"
+    },
+    {
+      "name": "Idle_Return",
+      "from": 27,
+      "to": 27,
+      "color": "93a7a5ff"
+    },
+    {
+      "name": "Recovery_01",
+      "from": 28,
+      "to": 30,
+      "color": "8da087ff"
+    },
+    {
+      "name": "Recovery_02",
+      "from": 31,
+      "to": 33,
+      "color": "849890ff"
+    }
+  ],
+  "tile_mode_x_basis_x": 96,
+  "tile_mode_x_basis_y": 0,
+  "tile_mode_y_basis_x": 0,
+  "tile_mode_y_basis_y": 112,
+  "tilesets": [],
+  "user_data": "",
+  "vanishing_points": []
+}
