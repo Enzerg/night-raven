@@ -1,0 +1,61 @@
+{
+  "source_frames": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "size": [
+    192,
+    160
+  ],
+  "layers": [
+    "hair_back",
+    "body_base",
+    "body_details",
+    "boots",
+    "lower_clothing",
+    "upper_clothing",
+    "armor",
+    "belt",
+    "scabbard",
+    "accessories",
+    "weapon",
+    "arms_in_front",
+    "face",
+    "hair_front",
+    "attack_fx"
+  ],
+  "visible": [
+    "hair_back",
+    "body_base",
+    "body_details",
+    "boots",
+    "lower_clothing",
+    "upper_clothing",
+    "armor",
+    "belt",
+    "scabbard",
+    "accessories",
+    "weapon",
+    "arms_in_front",
+    "face",
+    "hair_front",
+    "attack_fx"
+  ],
+  "fps": 24.0,
+  "durations": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}
