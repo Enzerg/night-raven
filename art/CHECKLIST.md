@@ -25,6 +25,10 @@ Cada etapa passa pela aprovação do autor. Marque como concluída somente após
 
 ### Novo combo modular
 
+- [ ] **Avanço e giro no protagonista · v1 para avaliação** · [Combo com avanço](sprites/personagem/combo-avanco-giro-base-v1/com-avanco.gif) · [Comparação com a v3 à esquerda](sprites/personagem/combo-avanco-giro-base-v1/comparacao-v3.gif) · [Giro lento](sprites/personagem/combo-avanco-giro-base-v1/giro-lento.gif) · [Corpo-base](sprites/personagem/combo-avanco-giro-base-v1/corpo-base.gif) · [Sem efeitos](sprites/personagem/combo-avanco-giro-base-v1/sem-efeitos.gif) · [Pixelorama](sprites/personagem/combo-avanco-giro-base-v1/combo-avanco-giro.pxo) · [Folha PNG](sprites/personagem/combo-avanco-giro-base-v1/combo-avanco-giro.png) · [Camadas e tempos](sprites/personagem/combo-avanco-giro-base-v1/camadas/sequencia.json).
+  - **Passou na conferência técnica** · 45 quadros de 192 × 160 px e 15 camadas. O PXO relido coincide com as folhas e o PNG composto. Entrada e saída idênticas às da v18 em todas as camadas. O corpo do primeiro quadro coincide com a base v2. A linha do tempo preserva os 2,89 s da referência aprovada. Cada unidade de duração equivale a 10 ms. Seis tags separam entrada, descida, lateral, avanço, giro e retorno. O deslocamento de 75 px corresponde à prévia com avanço.
+  - **Revisão visual** · Conferidos o molde, as peças, os contatos sem efeitos, a folha e as amostras de reprodução em velocidade normal e lenta. Giro nos quadros 21–39. No 30, a mão fica oculta e só a ponta da espada aparece. Avaliar a troca de apoio em 29–35 e o retorno à guarda baixa do protagonista. A abertura no editor não foi testada. **Não se aplica** · Recuperações individuais e integração no jogo.
+
 - [x] **Avanço e giro · referência v3 aprovada pelo autor** · [Prévia](referencias/combo-avanco-giro-18/v3/com-avanco.gif) · [MP4](referencias/combo-avanco-giro-18/v3/com-avanco.mp4) · [Giro lento](referencias/combo-avanco-giro-18/v3/giro-lento.gif) · [Comparação v2 à esquerda e v3 à direita](referencias/combo-avanco-giro-18/v3/comparacao-giro.gif) · [Folha](referencias/combo-avanco-giro-18/v3/quadros.png) · [Tempos](referencias/combo-avanco-giro-18/v3/tempos.json). Revisados os 27 intermediários, incluindo os 13 do giro.
   - **Passou na conferência técnica** · Os 18 originais coincidem pixel a pixel com a fonte. As dez camadas recompõem os intermediários. Mesma linha do tempo da v2, com 45 quadros de 232 × 160 px, 2,89 s e avanço preservado.
   - **Revisão visual** · Inspecionados os quadros, as camadas do giro sem rastro e as amostras de reprodução do MP4 e da comparação lenta. A aprovação se refere ao estudo de movimento e acabamento. A adaptação ao protagonista tem avaliação própria.
@@ -81,11 +85,12 @@ Cada etapa passa pela aprovação do autor. Marque como concluída somente após
 
 ## 3. Refazer repouso, caminhada e corrida
 
-### Espada na mão · após aprovação da nova sequência
+### Espada na mão · novo repouso e continuidade
 
-Manter os originais com bainha e apresentar cada novo ciclo para aprovação. Usar o repouso do combo como pose comum de entrada e retorno.
+Manter os originais com bainha e apresentar cada novo ciclo para aprovação. O autor escolheu a [referência de seis poses](referencias/repouso-gemini-6/original.png) para o novo repouso, a corrida e o pulo.
 
-- [ ] Repouso com respiração sutil e transição para o primeiro ataque.
+- [ ] **Repouso com respiração v1 · aguardando aprovação visual** · Oito quadros de 192 × 160 px, 35 tempos a 12 fps, botas fixas e espada na mão. [Prévia](sprites/personagem/repouso-modelo-gemini-v1/repouso.gif) · [Detalhe](sprites/personagem/repouso-modelo-gemini-v1/respiracao-detalhe.gif) · [Pixelorama](sprites/personagem/repouso-modelo-gemini-v1/repouso.pxo) · [PNG](sprites/personagem/repouso-modelo-gemini-v1/repouso.png).
+- [ ] Conferir o encaixe entre o novo repouso e a entrada e o retorno do combo.
 - [ ] Caminhada com rotação dos ombros e balanço dos braços.
 - [ ] Corrida e frenagem até o repouso, revendo volume e luminosidade.
 - [ ] Pulo, queda e aterrissagem.

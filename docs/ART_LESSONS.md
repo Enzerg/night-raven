@@ -139,6 +139,20 @@ Conferir o apoio com o deslocamento horizontal aplicado e rever o [giro a meia v
 
 Na v3, o sombreado segue o volume do braço até o punho. A sombra da cava fica na regata. Os rostos reaproveitam desenhos da fonte na escala nativa. As mechas, as dobras das costas, os bolsos, os apoios das botas e os rastros receberam retoques locais. Para evitar cintilação, conferir os materiais entre dois originais na mesma escala, separar a sombra do piso da textura da calça e alternar a exibição dos rastros. Na ampliação, a textura dos intermediários ainda é mais uniforme em alguns trechos. A aprovação do acabamento cabe ao autor.
 
+## Avanço e giro do protagonista · v1
+
+**Testado em amostra.** O estudo v3 de 232 × 160 px foi aprovado como referência de movimento. A [adaptação modular](../art/sprites/personagem/combo-avanco-giro-base-v1/combo-avanco-giro.pxo) preserva a célula do protagonista de 192 × 160 px. Para comparar os movimentos, usar a [prévia sincronizada](../art/sprites/personagem/combo-avanco-giro-base-v1/comparacao-v3.gif). Os valores em `preview_offset_x` pertencem à apresentação. O projeto editável mantém a animação local.
+
+Na primeira passagem, a união do tronco com a pelve formava uma linha horizontal. Conferir a [base descoberta](../art/sprites/personagem/combo-avanco-giro-base-v1/corpo-base.gif) ajudou a corrigir a transição de luz no quadril e no pescoço. No 19, a mão livre aparecia na lateral sem que o antebraço estivesse legível. Reposicionamos o cotovelo e o punho. No 30, o corpo deixava visível um único pixel da espada. A nova projeção deixa a ponta visível à esquerda, com a mão oculta pelas costas. A camada `weapon` contém só a porção visível nesse quadro. Ao trocar o equipamento, rever a oclusão em 29–31.
+
+Na saída do giro, o rastro do 38 tocava a borda esquerda. Reduzimos a largura do arco e conferimos os limites das 45 células. Revisar o alcance dos rastros e da lâmina separadamente. Conferir a passagem de costas e os pés também [sem efeitos](../art/sprites/personagem/combo-avanco-giro-base-v1/sem-efeitos.gif).
+
+## Repouso com espada na mão · separar a lâmina da calça
+
+**Testada na sequência v1, com aprovação artística pendente.** Na [referência de seis poses](../art/referencias/repouso-gemini-6/original.png), a espada oculta o tecido das duas coxas. Na primeira reconstrução, ocultar a arma revelou uma faixa diagonal de sombra na calça. A composição vestida escondia a falha.
+
+Na [versão editável](../art/sprites/personagem/repouso-modelo-gemini-v1/repouso.pxo), a sombra foi refeita seguindo o volume de cada perna. A mão passa sobre o cabo em `arms_in_front`. Para revisar, ocultar `weapon`, examinar as coxas sobre fundo claro e recolocar a arma. Verificar a pega e a ponta na inspiração e na expiração. Conferir as solas entre o último quadro e o primeiro. Neste repouso, as botas e a calça permanecem idênticas nos oito quadros. A corrida e o pulo exigem novos encaixes por pose.
+
 ## Como registrar uma nova lição
 
 Inclua o asset, a versão e os quadros afetados, o sintoma observável, as evidências que confirmam a causa ou a hipótese a investigar, a correção testada, o resultado, o método de prevenção e outros elementos que mereçam a mesma verificação. Marque a solução como **testada em amostra**, **validada em sequência** ou **pendente de validação**, segundo a evidência disponível. Registre a aprovação do autor quando ela ocorrer.

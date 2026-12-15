@@ -1,0 +1,80 @@
+{
+  "size": [
+    360,
+    376
+  ],
+  "layers": [
+    "hair_back",
+    "body_base",
+    "body_details",
+    "boots",
+    "lower_clothing",
+    "upper_clothing",
+    "armor",
+    "belt",
+    "scabbard",
+    "accessories",
+    "weapon",
+    "arms_in_front",
+    "face",
+    "hair_front",
+    "attack_fx"
+  ],
+  "visible": [
+    "hair_back",
+    "body_base",
+    "body_details",
+    "boots",
+    "lower_clothing",
+    "upper_clothing",
+    "armor",
+    "belt",
+    "scabbard",
+    "accessories",
+    "weapon",
+    "arms_in_front",
+    "face",
+    "hair_front",
+    "attack_fx"
+  ],
+  "fps": 12,
+  "durations": [
+    6,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4
+  ],
+  "tags": [
+    {
+      "name": "idle",
+      "color": "7695aaff",
+      "from": 1,
+      "to": 8
+    }
+  ],
+  "source": "art/referencias/repouso-gemini-6/original.png",
+  "source_frames": [
+    1,
+    6,
+    2,
+    3,
+    3,
+    2,
+    4,
+    5
+  ],
+  "upper_offset_y_native": [
+    0,
+    -2,
+    0,
+    1,
+    0,
+    -1,
+    -2,
+    -1
+  ]
+}
